@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Sahil 👋</h1>
 
 <p align="center">
-  <b>Data & Quant-focused developer</b> — I build tools that turn raw data into decisions:
-  AI analytics, quantum & classical portfolio optimization, and trading systems.
+  <b>Data Analyst</b> — I turn large, messy datasets into decisions that hold up to scrutiny.
+  SQL, Python and Tableau, with a habit of checking whether the number is actually believable.
 </p>
 
 <p align="center">
@@ -14,6 +14,10 @@
 ---
 
 ### 🚀 Featured Projects
+
+**[🏦 banking-complaints-analysis](https://github.com/sahilsharma0309/banking-complaints-analysis)** — *SQL (PostgreSQL) · Python · Tableau*
+End-to-end analysis of **624,708 CFPB banking complaints** across 3,193 companies and 36 months. Proves that **complaint volume misranks the industry** — the 2nd-largest complaint generator ranks **25th of 28** once normalised by FDIC assets, while the worst performer runs at **4.6× the peer average**. Chi-square testing (Cramér's V 0.34 vs 0.19, n=624k) showed complaint outcome depends **1.8× more on the company than the product**.
+🔗 [Project site](https://sahilsharma0309.github.io/banking-complaints-analysis/) · [Live Tableau dashboard](https://public.tableau.com/views/banking_complaints_dashboard/Dashboard)
 
 **[📈 quantum-portfolio-optimizer](https://github.com/sahilsharma0309/quantum-portfolio-optimizer)** — *Python · Qiskit · QAOA*
 Portfolio selection as a QUBO solved with QAOA — **verified on a real 127-qubit IBM QPU**, where it recovered the exact classical optimum on a 6-asset NSE problem. Honestly benchmarked vs brute force (no oversold "quantum advantage").
@@ -30,5 +34,4 @@ Upload a CSV, ask a question in plain English, and get a chart, a written insigh
 ---
 
 ### 🛠️ Tech
-`Python` · `Pandas / NumPy` · `Streamlit` · `LLMs / PandasAI` · `Qiskit` · `Optimization` · `Backtesting` · `Data Viz`
-
+`SQL / PostgreSQL` · `Python` · `Pandas / NumPy` · `Tableau` · `Power BI` · `Excel` · `Statistics` · `ETL / Data Cleaning` · `Streamlit` · `Git`
